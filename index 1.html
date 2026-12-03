@@ -1,0 +1,614 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VIBE MUSIC | Sua música, sua vibe</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#inicio">
+                VIBE <span>MUSIC</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Início</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#generos">Gêneros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#artistas">Artistas</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#playlists">Playlists</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- INÍCIO -->
+    <header id="inicio" class="hero">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <span class="badge rounded-pill">
+                    DESCUBRA NOVAS VIBES
+                </span>
+
+                <h1>
+                    Sua música.<br>
+                    Sua <span>identidade.</span>
+                </h1>
+
+                <p>
+                    Do Rock ao Trap, do Pop ao Geek.
+                    Descubra novos sons, conheça artistas
+                    e encontre músicas que combinam com você.
+                </p>
+
+                <a href="#generos" class="btn btn-purple btn-lg">
+                    Explorar músicas
+                </a>
+
+                <a href="#playlists" class="btn btn-outline-light btn-lg">
+                    Ver playlists
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- GÊNEROS MUSICAIS -->
+    <section id="generos" class="section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>EXPLORE</span>
+                <h2>Gêneros musicais</h2>
+                <p>Encontre seu estilo e descubra novas possibilidades.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- ROCK -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="music-card rock">
+
+                        <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=80"
+                            alt="Show de rock">
+
+                        <div class="card-overlay">
+                            <h3>Rock</h3>
+                            <p>Guitarras, energia e atitude.</p>
+                            <a href="#playlists" class="btn btn-light btn-sm">
+                                Explorar
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- POP -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="music-card pop">
+
+                        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=800&q=80"
+                            alt="Festival de música pop">
+
+                        <div class="card-overlay">
+                            <h3>Pop</h3>
+                            <p>Ritmos modernos e grandes sucessos.</p>
+                            <a href="#playlists" class="btn btn-light btn-sm">
+                                Explorar
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TRAP -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="music-card trap">
+
+                        <img src="https://images.unsplash.com/photo-1571266028243-d220c9c3b5e0?auto=format&fit=crop&w=800&q=80"
+                            alt="Artista em apresentação musical">
+
+                        <div class="card-overlay">
+                            <h3>Trap</h3>
+                            <p>Batidas marcantes e cultura urbana.</p>
+                            <a href="#playlists" class="btn btn-light btn-sm">
+                                Explorar
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GEEK -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="music-card geek">
+
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+                            alt="Ambiente inspirado em fantasia">
+
+                        <div class="card-overlay">
+                            <h3>Geek</h3>
+                            <p>Anime, games e universos fantásticos.</p>
+                            <a href="#playlists" class="btn btn-light btn-sm">
+                                Explorar
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ROCK CRISTÃO -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="music-card gospel">
+
+                        <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=800&q=80"
+                            alt="Apresentação musical em igreja">
+
+                        <div class="card-overlay">
+                            <h3>Rock Cristão</h3>
+                            <p>Fé, mensagens e guitarras.</p>
+                            <a href="#playlists" class="btn btn-light btn-sm">
+                                Explorar
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ELETRÔNICA -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="music-card electronic">
+
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80"
+                            alt="DJ em festival de música eletrônica">
+
+                        <div class="card-overlay">
+                            <h3>Eletrônica</h3>
+                            <p>Batidas, sintetizadores e festivais.</p>
+                            <a href="#playlists" class="btn btn-light btn-sm">
+                                Explorar
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESTAQUES / CAROUSEL -->
+    <section id="destaques" class="section-padding carousel-section">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>DESTAQUES</span>
+                <h2>O universo da música</h2>
+                <p>Explore diferentes experiências musicais.</p>
+            </div>
+
+
+            <div id="musicCarousel" class="carousel slide"
+                data-bs-ride="carousel">
+
+                <!-- INDICADORES -->
+                <div class="carousel-indicators">
+
+                    <button type="button"
+                        data-bs-target="#musicCarousel"
+                        data-bs-slide-to="0"
+                        class="active">
+                    </button>
+
+                    <button type="button"
+                        data-bs-target="#musicCarousel"
+                        data-bs-slide-to="1">
+                    </button>
+
+                    <button type="button"
+                        data-bs-target="#musicCarousel"
+                        data-bs-slide-to="2">
+                    </button>
+
+                </div>
+
+
+                <!-- IMAGENS -->
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+
+                        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1600&q=85"
+                            class="d-block w-100"
+                            alt="Festival de música">
+
+                        <div class="carousel-caption">
+                            <h3>Viva a música</h3>
+                            <p>Uma experiência que conecta pessoas.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="carousel-item">
+
+                        <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1600&q=85"
+                            class="d-block w-100"
+                            alt="Show com iluminação roxa">
+
+                        <div class="carousel-caption">
+                            <h3>Sinta a energia</h3>
+                            <p>O som que transforma cada momento.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="carousel-item">
+
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1600&q=85"
+                            class="d-block w-100"
+                            alt="Cantora se apresentando">
+
+                        <div class="carousel-caption">
+                            <h3>Encontre sua vibe</h3>
+                            <p>Descubra artistas e estilos diferentes.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTROLES -->
+                <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#musicCarousel"
+                    data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon"></span>
+
+                </button>
+
+
+                <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#musicCarousel"
+                    data-bs-slide="next">
+
+                    <span class="carousel-control-next-icon"></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ARTISTAS -->
+    <section id="artistas" class="section-padding">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>CONHEÇA</span>
+                <h2>Artistas em destaque</h2>
+                <p>Alguns nomes conhecidos de diferentes estilos musicais.</p>
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-6 col-md-3">
+
+                    <div class="artist-card">
+
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80"
+                            alt="Retrato ilustrativo de artista">
+
+                        <h3>Rock</h3>
+                        <p>Bandas e artistas do gênero.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3">
+
+                    <div class="artist-card">
+
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80"
+                            alt="Retrato ilustrativo de artista">
+
+                        <h3>Pop</h3>
+                        <p>Vozes e sucessos mundiais.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3">
+
+                    <div class="artist-card">
+
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=500&q=80"
+                            alt="Retrato ilustrativo de artista">
+
+                        <h3>Trap</h3>
+                        <p>Novas tendências urbanas.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3">
+
+                    <div class="artist-card">
+
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=500&q=80"
+                            alt="Retrato ilustrativo de artista">
+
+                        <h3>Geek</h3>
+                        <p>Música de animes e jogos.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PLAYLISTS -->
+    <section id="playlists" class="section-padding playlist-section">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>SELEÇÃO ESPECIAL</span>
+                <h2>Playlists para cada momento</h2>
+                <p>Escolha uma vibe e descubra uma seleção musical.</p>
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="playlist-card">
+
+                        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80"
+                            alt="Equipamentos de produção musical">
+
+                        <div class="playlist-info">
+                            <span>PLAYLIST 01</span>
+                            <h3>Rock & Alternative</h3>
+                            <p>Guitarras e grandes emoções.</p>
+                            <a href="#sobre" class="btn btn-purple">
+                                Conhecer
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="playlist-card">
+
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80"
+                            alt="Apresentação de música ao vivo">
+
+                        <div class="playlist-info">
+                            <span>PLAYLIST 02</span>
+                            <h3>Geek Universe</h3>
+                            <p>Trilhas, animes e jogos.</p>
+                            <a href="#sobre" class="btn btn-purple">
+                                Conhecer
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="playlist-card">
+
+                        <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=800&q=80"
+                            alt="Violão em ambiente musical">
+
+                        <div class="playlist-info">
+                            <span>PLAYLIST 03</span>
+                            <h3>Gospel & Worship</h3>
+                            <p>Músicas de fé e adoração.</p>
+                            <a href="#sobre" class="btn btn-purple">
+                                Conhecer
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section-padding">
+
+        <div class="container">
+
+            <div class="about-box">
+
+                <span>QUEM SOMOS</span>
+
+                <h2>Mais que música.<br>
+                    Uma questão de identidade.</h2>
+
+                <p>
+                    O Vibe Music é um projeto acadêmico desenvolvido
+                    para apresentar diferentes gêneros musicais,
+                    artistas e playlists em um único ambiente.
+                    A proposta é mostrar como a música conecta
+                    culturas, sentimentos e pessoas.
+                </p>
+
+                <a href="#inicio" class="btn btn-purple">
+                    Voltar ao início
+                </a>
+
+                <button onclick="window.print()"
+                    class="btn btn-outline-light">
+                    Imprimir página
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row text-center text-md-start g-4">
+
+                <div class="col-md-4">
+
+                    <h3>VIBE MUSIC</h3>
+
+                    <p>
+                        Descubra sons, estilos e novas experiências
+                        musicais.
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h4>Projeto acadêmico</h4>
+
+                    <p>Autor: Diógenes Souza Carvalho</p>
+
+                    <p>Orientadora: Professora Débora</p>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h4>Instituição</h4>
+
+                    <p>Curso: Informática</p>
+
+                    <p>ETEC Antônio Furlan</p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="copyright">
+                © 2026 Vibe Music. Projeto desenvolvido com HTML5,
+                CSS3 e Bootstrap 5.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT DO BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

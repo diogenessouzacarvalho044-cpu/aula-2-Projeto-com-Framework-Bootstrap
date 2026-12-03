@@ -1,0 +1,417 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    background-color: #101014;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --roxo: #923cff;
+    --roxo-claro: #b47aff;
+    --preto: #101014;
+    --cinza: #1b1b23;
+    --texto: #b9b9c5;
+}
+
+.section-padding {
+    padding: 85px 0;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background-color: rgba(12, 12, 17, 0.97);
+    border-bottom: 1px solid #292331;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.navbar-brand span {
+    color: var(--roxo-claro);
+}
+
+.nav-link {
+    color: #d1d1d8;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--roxo-claro);
+}
+
+
+/* BOTÕES */
+
+.btn-purple {
+    background-color: var(--roxo);
+    color: white;
+    border: 1px solid var(--roxo);
+    transition: 0.3s;
+}
+
+.btn-purple:hover {
+    background-color: #7225d4;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* INÍCIO */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 10, 15, 0.98),
+            rgba(10, 10, 15, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    padding-top: 75px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content .badge {
+    background-color: #39205b;
+    color: #d7baff;
+    padding: 10px 16px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 75px);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--roxo-claro);
+}
+
+.hero p {
+    color: #c6c6d0;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* TÍTULOS DAS SEÇÕES */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span,
+.about-box span {
+    color: var(--roxo-claro);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.section-title p {
+    color: var(--texto);
+}
+
+
+/* CARDS DE GÊNEROS */
+
+.music-card {
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: var(--cinza);
+}
+
+.music-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.music-card:hover img {
+    transform: scale(1.1);
+}
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+
+    padding: 25px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.9)
+    );
+}
+
+.card-overlay h3 {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.card-overlay p {
+    color: #dedee5;
+}
+
+.card-overlay .btn {
+    width: fit-content;
+}
+
+
+/* CAROUSEL */
+
+.carousel-section {
+    background-color: #18151f;
+}
+
+.carousel {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+.carousel-caption {
+    bottom: 65px;
+}
+
+.carousel-caption h3 {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+
+/* ARTISTAS */
+
+.artist-card {
+    text-align: center;
+    background-color: var(--cinza);
+    padding: 20px 12px;
+    border-radius: 15px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.artist-card:hover {
+    transform: translateY(-7px);
+    background-color: #292033;
+}
+
+.artist-card img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 18px;
+    border: 3px solid var(--roxo);
+}
+
+.artist-card h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.artist-card p {
+    font-size: 14px;
+    color: var(--texto);
+}
+
+
+/* PLAYLISTS */
+
+.playlist-section {
+    background-color: #18151f;
+}
+
+.playlist-card {
+    background-color: #24212c;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.playlist-card:hover {
+    transform: translateY(-7px);
+}
+
+.playlist-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.playlist-info {
+    padding: 22px;
+}
+
+.playlist-info span {
+    color: var(--roxo-claro);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.playlist-info h3 {
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.playlist-info p {
+    color: var(--texto);
+}
+
+
+/* SOBRE */
+
+.about-box {
+    background: linear-gradient(
+        120deg,
+        #291642,
+        #18151f
+    );
+
+    padding: 55px;
+    border-radius: 20px;
+}
+
+.about-box h2 {
+    font-size: 38px;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+.about-box p {
+    color: #d1c9dc;
+    line-height: 1.8;
+    max-width: 750px;
+    margin-bottom: 25px;
+}
+
+
+/* RODAPÉ */
+
+.footer {
+    background-color: #09090d;
+    padding: 55px 0 20px;
+    border-top: 1px solid #30263d;
+}
+
+.footer h3 {
+    color: var(--roxo-claro);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: var(--texto);
+    font-size: 14px;
+}
+
+.footer hr {
+    border-color: #39313f;
+    margin-top: 30px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 580px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .carousel-item img {
+        height: 300px;
+    }
+
+    .carousel-caption {
+        bottom: 35px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 23px;
+    }
+
+    .carousel-caption p {
+        font-size: 13px;
+    }
+
+    .about-box {
+        padding: 30px 22px;
+    }
+
+    .about-box h2 {
+        font-size: 29px;
+    }
+
+}
